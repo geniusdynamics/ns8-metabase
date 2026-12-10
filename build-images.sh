@@ -18,8 +18,7 @@ reponame="metabase"
 # renovate: datasource=npm packageName=corepack
 corepack_version=0.36.0
 # renovate: datasource=docker packageName=docker.io/metabase/metabase
-APP_VERSION=v0.50.18.1
-
+APP_VERSION=v0.65.9.2
 # Create a new empty container image
 container=$(buildah from scratch)
 
